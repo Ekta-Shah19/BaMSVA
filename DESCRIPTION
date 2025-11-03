@@ -1,0 +1,29 @@
+Package: BaMSVA
+Type: Package
+Title: Batch Correction Tool for Single-Cell Transcriptomics
+Version: 0.1.0
+Author: Ekta Shah, Clemens Kohl, Martin Vingron
+Maintainer: Ekta Shah <shah@molgen.mpg.de>
+Description: BaM-SVA is a batch-agnostic correction tool that aims to identify
+  and correct the batch effects in the data without any prior knowledge.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+RoxygenNote: 7.3.2
+Imports: Rcpp (>= 1.0.14),
+	data.table,
+    	S4Vectors,
+    	scater,
+    	scran,
+    	scuttle,
+    	SingleCellExperiment,
+    	stringr,
+    	SummarizedExperiment,
+	stats,
+    	zellkonverter,
+    	reticulate,
+    	BiocParallel,
+	RSpectra,
+	ggplot2,
+	sva
+LinkingTo: Rcpp, RcppEigen
